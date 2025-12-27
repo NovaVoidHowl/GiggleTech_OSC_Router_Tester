@@ -1,0 +1,30 @@
+{
+  "[python]": {
+    "editor.defaultFormatter": null,
+    "editor.formatOnSave": false,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+  "autopep8.args": [
+    "--indent-size=2",
+    "--max-line-length=120"
+  ],
+  "cSpell.enabledFileTypes": {
+    "ini": true,
+    "properties": true,
+    "toml": true
+  },
+  "cSpell.words": [
+    "frontmatter",
+    "giggletech",
+    "mdformat",
+    "pythonosc",
+    "venv"
+  ],
+  "editor.detectIndentation": false,
+  "editor.insertSpaces": true,
+  "editor.rulers": [
+    120
+  ],
+  "editor.tabSize": 2
+}
